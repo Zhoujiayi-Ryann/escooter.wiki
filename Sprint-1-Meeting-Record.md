@@ -1,7 +1,7 @@
 ## 📌 Sprint 1 Meeting Record
 
-📅 **Meeting Date:** May 5, 2025  
-📍 **Meeting Location:** Online  
+📅 **Meeting Date:** March 5, 2025  
+📍 **Meeting Location:** Offline  
 ⏰ **Meeting Time:** 18:00 - 19:00  
 👥 **Attendees:** All Team Members  
 
