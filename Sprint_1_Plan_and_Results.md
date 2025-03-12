@@ -1,6 +1,6 @@
 # 📖 Sprint 1 Plan and Results
 
-## 📌 1. Sprint 1 Plan
+## 📌 Sprint 1 Plan
 
 📅 **Start Date:** March 5, 2025  
 📅 **End Date:** March 15, 2025  
