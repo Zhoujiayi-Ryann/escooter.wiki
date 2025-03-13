@@ -11,12 +11,12 @@
 
 ### 📜 Meeting Agenda
 
-1️⃣ **Project Introduction** – Overview of project objectives  
+1️⃣ **Project Introduction** – Overview of project objectives
 2️⃣ **Technology Choosing** – Define tools to use to achieve the project
 3️⃣ **Work Allocation** – Define everyone's role
 4️⃣ **Process Confirmation** – What to be done before starting
 5️⃣ **Presentation Work Allocation** – Assign presentation tasks
-6️⃣ **Meeting Summary** – Q&A and final confirmations  
+6️⃣ **Meeting Summary** – Q&A and final confirmations
 
 ### 🔧 Work To Be Done
 
