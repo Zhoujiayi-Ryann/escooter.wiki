@@ -35,3 +35,12 @@
 4️⃣ **Integration Testing** - Ensure seamless communication between frontend and backend  
 5️⃣ **Documentation** - Maintain Sprint records and update Wiki  
 6️⃣ **Sprint Review** - Evaluate Sprint 1 and plan for Sprint 2  
+
+### 🎬 Results
+
+✅ **Clarify Work Content** - Distribute work to everyone  
+✅ **Frontend Development** - The home, bills and purchase pages  
+✅ **Backend Development** - Set up database and API needed   
+✅ **Adjust Design** - Optimize the original design during the development
+✅ **Documentation** - All Sprint records and Wiki are uploaded  
+✅ **Sprint Review** - Evaluate Sprint 1 and arrange next Sprint  
