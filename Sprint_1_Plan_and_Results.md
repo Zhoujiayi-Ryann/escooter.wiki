@@ -36,7 +36,7 @@
 5️⃣ **Documentation** - Maintain Sprint records and update Wiki  
 6️⃣ **Sprint Review** - Evaluate Sprint 1 and plan for Sprint 2  
 
-## 🎬 Sprint 1Results
+## 🎬 Sprint 1 Outcome and Results
 
 ✅ **Clarify Work Content** - Distribute work to everyone  
 ✅ **Frontend Development** - The home, bills and purchase pages  
