@@ -41,6 +41,6 @@
 ✅ **Clarify Work Content** - Distribute work to everyone  
 ✅ **Frontend Development** - The home, bills and purchase pages  
 ✅ **Backend Development** - Set up database and API needed   
-✅ **Adjust Design** - Optimize the original design during the development
+✅ **Adjust Design** - Optimize the original design during the development   
 ✅ **Documentation** - All Sprint records and Wiki are uploaded  
 ✅ **Sprint Review** - Evaluate Sprint 1 and arrange next Sprint  
