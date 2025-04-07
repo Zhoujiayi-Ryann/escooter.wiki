@@ -30,7 +30,7 @@
 
 1️⃣ **Requirement Analysis** - Define secondary priority functionality and project scope  
 2️⃣ **UI/UX Design** - Create wireframes and ensure good user experience  
-3️⃣ **Backend Development** - Develop database schema and corresbonding logic about account information, bills and notice info    
+3️⃣ **Backend Development** - Develop database schema and corresbonding logic about account, bills and notice info    
 4️⃣ **Integration Testing** - Ensure connection between frontend and backend  
 5️⃣ **Documentation** - Maintain Sprint records and update Wiki  
 6️⃣ **Sprint Review** - Evaluate Sprint 2 and plan for Sprint 3  
