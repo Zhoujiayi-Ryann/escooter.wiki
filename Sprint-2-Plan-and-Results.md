@@ -6,10 +6,10 @@
 📅 **End Date:** March 26, 2025  
 
 ### 🎯 Objectives
-✅ Design UI/UX prototypes needed
-✅ Finish the interfaces and WEB development
-✅ Ensure the connection between frontend and backend personally
-✅ Record Sprint 2 meeting minutes  
+✅ Design UI/UX prototypes needed 
+✅ Finish the interfaces and WEB development 
+✅ Ensure the connection between frontend and backend personally 
+✅ Record Sprint 2 meeting minutes   
 ✅ Plan Sprint 3 tasks  
 
 ---
@@ -30,7 +30,7 @@
 
 1️⃣ **Requirement Analysis** - Define secondary priority functionality and project scope  
 2️⃣ **UI/UX Design** - Create wireframes and ensure good user experience  
-3️⃣ **Backend Development** - Develop database schema and corresbonding logic about account information, bills and notice info.
+3️⃣ **Backend Development** - Develop database schema and corresbonding logic about account information, bills and notice info 
 4️⃣ **Integration Testing** - Ensure connection between frontend and backend  
 5️⃣ **Documentation** - Maintain Sprint records and update Wiki  
 6️⃣ **Sprint Review** - Evaluate Sprint 2 and plan for Sprint 3  
