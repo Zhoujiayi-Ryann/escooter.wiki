@@ -6,7 +6,9 @@
 📅 **End Date:** March 26, 2025  
 
 ### 🎯 Objectives
-✅ Design UI/UX prototypes needed
+✅ Design UI/UX prototypes needed 
+***
+
 ✅ Finish the interfaces and WEB development 
 ✅ Ensure the connection between frontend and backend personally 
 ✅ Record Sprint 2 meeting minutes   
