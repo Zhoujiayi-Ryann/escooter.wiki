@@ -1,45 +1,64 @@
 <html>
 <body>
 <hr>
-<h1>📖 Sprint 4 Plan and Results</h1>
-<h2>📌 Sprint 4 Plan</h2>
-<p>📅 <strong>Start Date:</strong> April 17, 2025<br>
-📅 <strong>End Date:</strong> April 27, 2025</p>
-<h3>🎯 Objectives</h3>
-<p>✅ Resolve all remaining bugs on the Admin Panel<br>
-✅ Implement and test image upload in feedback module<br>
-✅ Perform comprehensive system testing and optimization<br>
-✅ Finalize and freeze all functionalities<br>
-✅ Conduct final review and documentation</p>
+<h1>📊 Sprint 4 – Meeting Records</h1>
 <hr>
-<h3>👨‍💻 Task Assignments</h3>
+<h2>📍 Meeting 1</h2>
+<p><strong>📅 Date:</strong> 17th April, 2025<br>
+<strong>🕒 Time:</strong> 18:30 - 21:00<br>
+<strong>📌 Location:</strong> Offline<br>
+<strong>👥 Attendees:</strong> All Team Members</p>
+<h3>📜 Agenda</h3>
+<ol>
+<li>
+<p>Final Sprint Planning – Confirm final sprint schedule and task scope</p>
+</li>
+<li>
+<p>Bug List Review – Collect and categorize all remaining admin-side bugs</p>
+</li>
+<li>
+<p>Feedback Module Enhancement – Discuss feasibility of image upload feature</p>
+</li>
+<li>
+<p>Meeting Summary – Clarify responsibilities and distribute tasks</p>
+</li>
+</ol>
+<h3>✅ Work Completed</h3>
+<ul>
+<li>
+<p>Reviewed admin panel feedback and compiled full bug list</p>
+</li>
+<li>
+<p>Finalized Sprint 4 scope – focus on polishing, bug fixing, and image upload</p>
+</li>
+<li>
+<p>Assigned each bug to a specific member for focused resolution</p>
+</li>
+</ul>
+<h3>🔧 Work To Be Done</h3>
+<ul>
+<li>
+<p>Complete all admin panel bug fixes</p>
+</li>
+<li>
+<p>Begin image upload feature implementation in feedback module</p>
+</li>
+<li>
+<p>Conduct user testing for resolved features</p>
+</li>
+</ul>
+<h3>📑 Task Allocation</h3>
 
-Task | Assigned Members
+Task | Responsible Members
 -- | --
-Bug Fixing (Admin) 🐞 | @ranchongyu @ededyyy
-Image Upload 🖼 | @ranchongyu
-System Testing 🧪 | @Zhoujiayi-Ryann
-Documentation 📖 | @Zhoujiayi-Ryann
-Final Review 🧾 | All Members
+Admin Panel Bug Fixing | Ranchongyu, Xuminyue, Zhuhaoyu
+Feedback Image Upload Design | Ranchongyu
+Testing and Regression Tracking | Zhoujiayi, Tangshiyu
+Code Merge and Review | All Team Members
 
 
+<p><strong>📝 Meeting Recorder:</strong> @Ranchongyu</p>
 <hr>
-<h3>🛠 Execution Plan</h3>
-<p>1️⃣ <strong>Meeting 1 (Apr 17)</strong> – List all known issues and assign bug-fixing tasks<br>
-2️⃣ <strong>Meeting 2 (Apr 21)</strong> – Review progress, verify feedback image upload, and retest fixed bugs<br>
-3️⃣ <strong>Meeting 3 (Apr 26)</strong> – Conduct final system-wide check, confirm all features complete, finalize documentation<br>
-4️⃣ <strong>Bug Fixing</strong> – Address all frontend/backend issues in admin system<br>
-5️⃣ <strong>New Feature: Image Upload in Feedback</strong> – Support multi-image upload, preview, and server storage<br>
-6️⃣ <strong>Sprint Documentation</strong> – Write Sprint 4 summary, finalize Wiki and user manuals<br>
-7️⃣ <strong>Project Wrap-Up</strong> – Lock source code, deploy production build</p>
-<hr>
-<h2>🎬 Sprint 4 Outcome and Results</h2>
-<p>✅ <strong>Three Effective Meetings Held</strong> – All development and testing efforts were collaboratively tracked and aligned<br>
-✅ <strong>Admin Bug Fixes Completed</strong> – All reported issues in the admin dashboard (status toggle, data sync, badge display, etc.) fully resolved<br>
-✅ <strong>Image Upload Feature Delivered</strong> – Feedback module now supports image upload, preview, and backend storage integration<br>
-✅ <strong>No Remaining Bugs</strong> – Final testing confirmed the system runs stably on all platforms<br>
-✅ <strong>Final Documentation Completed</strong> – All documentation and system records updated and uploaded to Wiki<br>
-✅ <strong>Project Successfully Finalized</strong> – All planned features are complete and functional; system is ready for delivery and deployment 🎉</p>
-<hr>
+
 </body>
 </html>
