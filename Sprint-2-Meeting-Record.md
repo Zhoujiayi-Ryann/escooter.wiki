@@ -4,17 +4,17 @@
 
 ## 📊 Meeting 1
 
-📅 **Meeting Date:** 28th March, 2025
-📍 **Meeting Location:** Offline
-⏰ **Meeting Time:** 19:00 - 21:00
-👥 **Attendees:** All Team Members
+📅 **Meeting Date:** 28th March, 2025  
+📍 **Meeting Location:** Offline  
+⏰ **Meeting Time:** 19:00 - 21:00  
+👥 **Attendees:** All Team Members  
 
 ### 📜 Meeting Agenda
 
-1️⃣ **Sprint 1 Review & Feedback** – Go through previous sprint achievements and reflect on feedback
-2️⃣ **Sprint 2 Planning** – Clarify development goals and core features for this sprint
-3️⃣ **Task Breakdown** – Assign responsibilities for both frontend and backend
-4️⃣ **Technical Planning** – Discuss backend API expansion and database adjustments
+1️⃣ **Sprint 1 Review & Feedback** – Go through previous sprint achievements and reflect on feedback   
+2️⃣ **Sprint 2 Planning** – Clarify development goals and core features for this sprint  
+3️⃣ **Task Breakdown** – Assign responsibilities for both frontend and backend  
+4️⃣ **Technical Planning** – Discuss backend API expansion and database adjustments  
 
 ### ☑️ Work Have Done
 
