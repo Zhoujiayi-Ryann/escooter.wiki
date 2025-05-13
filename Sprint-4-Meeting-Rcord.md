@@ -4,61 +4,59 @@
 <h1>📊 Sprint 4 – Meeting Records</h1>
 <hr>
 <h2>📍 Meeting 1</h2>
-<p><strong>📅 Date:</strong> 17th April, 2025<br>
-<strong>🕒 Time:</strong> 18:30 - 21:00<br>
+<p><strong>📅 Date:</strong> 25th April, 2025<br>
+<strong>🕒 Time:</strong> 19:00 - 21:00<br>
 <strong>📌 Location:</strong> Offline<br>
 <strong>👥 Attendees:</strong> All Team Members</p>
 <h3>📜 Agenda</h3>
 <ol>
 <li>
-<p>Final Sprint Planning – Confirm final sprint schedule and task scope</p>
+<p>Sprint 4 Midpoint Review – Check remaining admin bugs and feedback module progress</p>
 </li>
 <li>
-<p>Bug List Review – Collect and categorize all remaining admin-side bugs</p>
+<p>Test Result Collection – Review current system performance and usability test feedback</p>
 </li>
 <li>
-<p>Feedback Module Enhancement – Discuss feasibility of image upload feature</p>
+<p>Task Adjustment – Reassign unfinished bugs and new feedback tasks</p>
 </li>
 <li>
-<p>Meeting Summary – Clarify responsibilities and distribute tasks</p>
+<p>Demo Content Planning – Decide what features to demonstrate in final sprint review</p>
 </li>
 </ol>
 <h3>✅ Work Completed</h3>
 <ul>
 <li>
-<p>Reviewed admin panel feedback and compiled full bug list</p>
+<p>Admin-side bugs resolved: role tag inconsistency, chart display error, and coupon distribution issue</p>
 </li>
 <li>
-<p>Finalized Sprint 4 scope – focus on polishing, bug fixing, and image upload</p>
+<p>Feedback module image upload fully functional on both mobile and web</p>
 </li>
 <li>
-<p>Assigned each bug to a specific member for focused resolution</p>
+<p>Demo slide draft and flow proposed</p>
 </li>
 </ul>
 <h3>🔧 Work To Be Done</h3>
 <ul>
 <li>
-<p>Complete all admin panel bug fixes</p>
+<p>Final UI polishing and multi-device display testing</p>
 </li>
 <li>
-<p>Begin image upload feature implementation in feedback module</p>
+<p>Refine demo flow and record key interaction steps</p>
 </li>
 <li>
-<p>Conduct user testing for resolved features</p>
+<p>Collect user feedback data to prepare for Sprint review</p>
 </li>
 </ul>
 <h3>📑 Task Allocation</h3>
 
 Task | Responsible Members
 -- | --
-Admin Panel Bug Fixing | Ranchongyu, Xuminyue, Zhuhaoyu
-Feedback Image Upload Design | Ranchongyu
-Testing and Regression Tracking | Zhoujiayi, Tangshiyu
-Code Merge and Review | All Team Members
+Remaining Bug Fixes | Ranchongyu, Zhuhaoyu
+Final UI Polish | Tangshiyu, Xuminyue
+Demo Drafting & Feature Recording | Zhoujiayi, Ranchongyu
 
 
-<p><strong>📝 Meeting Recorder:</strong> @Ranchongyu</p>
+<p><strong>📝 Meeting Recorder:</strong> @Xuminyue</p>
 <hr>
-
 </body>
 </html>
