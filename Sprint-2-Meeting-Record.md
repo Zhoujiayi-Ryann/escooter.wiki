@@ -17,20 +17,20 @@
 4️⃣ **Technical Planning** – Discuss backend API expansion and database adjustments  
 
 ### ☑️ Work Have Done
-
-1️⃣ **Sprint 1 Summary Reviewed** – All team members reviewed feedback from Sprint 1 demo
-2️⃣ **Sprint 2 Goals Confirmed** – Decided to focus on user info management, order details, and admin interface base
-3️⃣ **Initial Task Allocation Completed** – Defined roles for development, testing, and UI improvement
-4️⃣ **Development Environment Synced** – Verified all members are set up for Sprint 2 coding tasks
+ 
+1️⃣ **Sprint 1 Summary Reviewed** – All team members reviewed feedback from Sprint 1 demo  
+2️⃣ **Sprint 2 Goals Confirmed** – Decided to focus on user info management, order details, and admin interface base  
+3️⃣ **Initial Task Allocation Completed** – Defined roles for development, testing, and UI improvement  
+4️⃣ **Development Environment Synced** – Verified all members are set up for Sprint 2 coding tasks  
 
 ### 🔧 Work To Be Done
 
-1️⃣ **User Information Function** – Implement editable user profile, including avatar, email, password
-2️⃣ **Order Details Page** – Design and implement detailed page for active and historical orders
-3️⃣ **Database Schema Adjustment** – Modify database to support new fields and relationships
-4️⃣ **Bug Logging & Handling** – Begin collecting bugs in a shared doc for future sprints
+1️⃣ **User Information Function** – Implement editable user profile, including avatar, email, password  
+2️⃣ **Order Details Page** – Design and implement detailed page for active and historical orders  
+3️⃣ **Database Schema Adjustment** – Modify database to support new fields and relationships   
+4️⃣ **Bug Logging & Handling** – Begin collecting bugs in a shared doc for future sprints    
 
-### 📑 Sprint2 Development Task Allocation
+### 📑 Sprint2 Development Task Allocation  
 
 | Task                        | Responsible Members   |
 | --------------------------- | --------------------- |
@@ -40,7 +40,7 @@
 | Testing & Integration Check | All Team Members      |
 
 📝 **Meeting Recorder:** @Tangshiyu
-
+ 
 ---
 
 
