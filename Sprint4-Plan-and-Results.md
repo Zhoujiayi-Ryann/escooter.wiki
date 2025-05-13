@@ -3,7 +3,7 @@
 <hr>
 <h1>📖 Sprint 4 Plan and Results</h1>
 <h2>📌 Sprint 4 Plan</h2>
-<p>📅 <strong>Start Date:</strong> April 27, 2025<br>
+<p>📅 <strong>Start Date:</strong> April 17, 2025<br>
 📅 <strong>End Date:</strong> May 6, 2025</p>
 <h3>🎯 Objectives</h3>
 <p>✅ Resolve all remaining bugs on the Admin Panel<br>
