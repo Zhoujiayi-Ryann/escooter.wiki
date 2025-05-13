@@ -2,7 +2,7 @@
 
 ## 📌 Sprint 3 Plan
 
-📅 **Start Date:** April 6, 2025  
+📅 **Start Date:** March 28, 2025  
 📅 **End Date:** April 16, 2025  
 
 ### 🎯 Objectives
